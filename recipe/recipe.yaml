@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.6.0"
+  version: "1.7.0"
 
 package:
   name: langchain
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langchain/langchain-${{ version }}.tar.gz
-  sha256: efbdc7889c4b30a81da02bbc8387cf54b4c98b0abbecccebaa8f2f6a5815bcdc
+  sha256: 3bc542540004ad1af9390593f774e16601068eb6e82e1f36364a3b89ef5d74d4
 
 build:
   number: 0
